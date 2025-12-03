@@ -1,0 +1,9 @@
+
+a, a:link, a:visited, a:hover, a:active {
+  color: inherit;
+  background-color: transparent;
+  text-decoration: inherit;
+  border: none;
+  box-shadow: none;
+  cursor: inherit;
+}

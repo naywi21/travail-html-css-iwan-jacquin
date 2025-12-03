@@ -1,0 +1,15 @@
+
+h1{
+    transition: color 0.15s ease, text-decoration 0.05s;
+}
+h1:hover {
+    color: green;
+}
+h1:active, h1:focus{
+    text-decoration: underline;
+}
+
+/* Paragraphes : italiques au survol */
+p:hover {
+    font-style: italic;
+}

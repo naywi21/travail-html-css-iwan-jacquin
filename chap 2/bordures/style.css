@@ -1,0 +1,40 @@
+body {
+    
+    background-color: grey;
+    color :white;
+    position: center;
+    
+}
+
+
+.article1{
+    background-color: rgba(0, 110, 255, 0.534);
+    border : 10px orange dashed;
+    margin-bottom: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.article2{
+    background-color: rgba(28, 185, 13, 0.534);
+    border : 10px orange dashed;
+    margin-bottom: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.article3{
+    background-color: rgba(188, 31, 236, 0.534);
+    border : 10px orange dashed;
+    margin-bottom: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.pingouin{
+    background-image: url("pingouin.png");
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: contain;
+    opacity: 0.5;
+}
